@@ -1,0 +1,10 @@
+# exemplo de operações de entrada (input)
+nome = str(input("Informe o seu nome: "))
+idade = int(input("informe a sua idade: "))
+altura = float(input("Informe a sua altura: "))
+
+#exemplo de operações de saída (print)
+print("O seu nome é", nome, ", sua idade é", idade, "anos e voce tem", altura, "m de altura")
+print("O seu nome é " + nome + ", sua idade é" + idade + "anos e voce tem" + altura + "m de altura")
+print("O seu nome é {}, sua idade é {} anos e sua altura é {}m.".format(nome, idade, altura))
+print(f"O seu nome é {nome}, sua idade é {idade} anos e sua altura é {altura}m.")
